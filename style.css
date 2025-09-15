@@ -1,0 +1,110 @@
+
+.footer{
+    margin-top: 200px;
+    width: 1312px;
+    height: 419px;
+    background-color: #D27722;
+    border-radius: 10px 10px 0 0 ;
+}
+.cool{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.footer_menu{
+    padding: 30px 0;
+    gap: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.menu{
+    margin: 25px 0;
+    display: flex;
+    flex-direction: column;
+}
+a{
+    text-decoration: none;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+}
+.cool h1{
+    font-size: 56px;
+    font-weight: 700;
+    color: #FFDBB8;
+}
+.about a{
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 400;
+}
+.menu a{
+    font-weight: 400;
+    font-size: 20px;
+    color: #FFDBB8;
+}
+.width_99{
+    width: 1235.5px;
+    height: 1px;
+    background-color: #FFDBB8;
+    margin-left: 30px;
+}
+.footer_end{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.USA_footer{
+    gap: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.fool{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footer_icon{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+.Legal{
+    margin-left: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.icom img{
+   margin: 0 4px 10px 0;
+}
+.Legal h3{
+    font-weight: 400;
+    font-size: 18px;
+    color: #FFFFFF;
+}
+.Legal a{
+    font-weight: 400;
+    font-size: 20px;
+    color: #FFDBB8;
+}
+.icom h3{
+    font-weight: 400;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin: 5px 0;
+}
+.usa_fool h3{
+    margin: 11px 0;
+    font-weight: 400;
+    font-size: 20px;
+    color: #FFDBB8;
+}
+.usa_fool p{
+    
+    font-weight: 400;
+    font-size: 20px;
+    color: #FFDBB8;
+}
